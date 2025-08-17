@@ -1,0 +1,71 @@
+IMPORTANTE ES VALIDAR CON JS si apreta una comuna que las siguientes opiciones sean en relación a esa comuna, provincia y no a las demás 
+
+region de coquimbo > provincia > comuna> sectores 
+
+
+Provincia de Elqui (Capital: Coquimbo)
+Coquimbo
+
+Sectores: Tierras Blancas, Sindempart, San Juan, El Llano, La Herradura, Totoralillo, Cuesta El Manzano.
+
+La Serena
+
+Sectores: Centro, Las Compañías, La Florida, Peñuelas Norte, Peñuelas Sur, Colina El Pino, El Milagro, El Romero, El Trapiche.
+
+Vicuña
+
+Sectores: Centro, Pisco Elqui, Alcohuaz, Horcón, El Tambo, La Calera.
+
+Paihuano
+
+Sectores: Centro, Horcón, La Calera, Gabriela Mistral.
+
+Andacollo
+
+Sectores: Centro, El Manzano, El Chanchillo, La Calera.
+
+La Higuera
+
+Sectores: Centro, Los Choros, Quebrada Honda, Punta de Choros.
+comunidadesagricolas.cl
+es.wikipedia.org
+lascomunas.cl
+
+Provincia de Limarí (Capital: Ovalle)
+Ovalle
+
+Sectores: Centro, Soruco, Samo Alto, Pichasca, Recoleta.
+
+Combarbalá
+
+Sectores: Centro, El Tambo, El Manzano, Soruco.
+
+Monte Patria
+
+Sectores: Centro, Gabriela Mistral, Carén, El Tambo.
+
+Punitaqui
+
+Sectores: Centro, Pueblo Viejo, Pueblo Nuevo.
+
+Río Hurtado
+
+Sectores: Centro, Pichasca, Carén.
+
+Provincia de Choapa (Capital: Illapel)
+Illapel
+
+Sectores: Centro, Tunga Sur, Tunga Norte, Cuz Cuz.
+
+Canela
+
+Sectores: Canela Baja, Canela Alta, Huentelauquén Norte, Huentelauquén Sur, Mincha Norte.
+
+Los Vilos
+
+Sectores: Centro, Pichidangui, Lo Muñoz, Los Cerrillos.
+
+Salamanca
+
+Sectores: Centro, Chalinga.
+

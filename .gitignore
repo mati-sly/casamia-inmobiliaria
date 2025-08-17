@@ -1,0 +1,10 @@
+.env
+*.env
+node_modules/
+vendor/
+*.sql
+*.backup
+setup/config.php
+phpMyAdmin/
+.DS_Store
+*.log
